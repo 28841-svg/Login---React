@@ -1,0 +1,168 @@
+
+.doritos-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    font-family: "Times New Roman", Times, Baskerville, Georgia, serif;
+}
+
+
+.doritos-banner {
+    flex: 1;
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.8), rgba(199, 74, 16, 0.466)),
+                url(https://grandesnomesdapropaganda.com.br/wp-content/uploads/2023/03/imagem-2023-03-15T085811.303.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    padding: 60px;
+}
+
+.doritos-overlay h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: #fff;
+    text-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+    margin-bottom: 125%;
+}
+
+.doritos-overlay p {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #fff;
+    text-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+    margin-bottom: 20px;
+}
+
+
+.doritos-area {
+    flex: 1;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.doritos-box {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    background: #1a1a1a;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.2);
+}
+
+
+.doritos-logo {
+    font-size: 1.8rem;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+}
+
+.doritos-triangulo {
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 18px solid #ff3c00;
+    transform: rotate(20deg);
+}
+
+
+.doritos-1 {
+    margin-bottom: 25px;
+}
+
+.doritos-1 label {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.doritos-1 input {
+    width: 100%;
+    padding: 14px;
+    border: 1.5px solid #333;
+    border-radius: 8px;
+    background: #111;
+    color: #ffffff;
+    transition: all 0.2s;
+}
+
+.doritos-1 input:focus {
+    outline: none;
+    border-color: #ff3c00;
+    box-shadow: 0 0 10px rgba(255, 60, 0, 0.5);
+}
+
+
+.doritos-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(45deg, #ff3c00, #ff7a00);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    letter-spacing: 1px;
+}
+
+.doritos-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.7);
+}
+
+/* Esqueci senha */
+.doritos-senha {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    font-size: 0.9rem;
+    color: #ff7a00;
+    text-decoration: none;
+}
+
+.doritos-forgot:hover {
+    text-decoration: underline;
+}
+
+
+
+/* Celular */
+@media (max-width: 767px) {
+    .doritos-banner {
+        display: none;
+    }
+
+    .doritos-form-area {
+        flex: 1;
+        padding: 20px;
+    }
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .doritos-banner {
+        flex: 0.45;
+        padding: 30px;
+    }
+
+    .doritos-form-area {
+        flex: 0.55;
+    }
+
+    .doritos-overlay h1 {
+        font-size: 2rem;
+    }
+}
